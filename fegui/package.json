@@ -9,7 +9,7 @@
   "dependencies": {
     "@floating-ui/dom": "^1.8.0",
     "@twotle/hexagon": "*",
-    "bootstrap": "6.0.0-alpha.1",
+    "bootstrap": "6.0.0-alpha.2",
     "bootstrap-icons": "^1.13.2",
     "isbot": "^5.2.4",
     "react": "^19.3.1",
