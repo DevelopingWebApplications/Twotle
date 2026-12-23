@@ -7,7 +7,7 @@
     "hexagon"
   ],
   "dependencies": {
-    "@floating-ui/dom": "^1.8.0",
+    "@floating-ui/dom": "^1.8.1",
     "@twotle/hexagon": "*",
     "bootstrap": "6.0.0-alpha.2",
     "bootstrap-icons": "^1.13.2",
@@ -22,7 +22,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "typescript": "^7.1.2",
-    "vite": "^8.4.4"
+    "vite": "^8.4.5"
   },
   "scripts": {
     "start": "react-router dev",
